@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leather Wipe Brand Concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Barlow+Condensed:wght@400;600;700&family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: sans-serif; }
+
+  /* ── NAV ── */
+  #main-nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(0,0,0,0.85);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 24px;
+    font-size: 13px;
+    letter-spacing: 0.18em;
+    color: #fff;
+  }
+  #main-nav a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  #main-nav a:hover { color: #fff; }
+  #main-nav .sep { color: rgba(255,255,255,0.3); }
+
+  /* ── SHARED SECTION ── */
+  section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 24px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ────────────────────────────────────────────
+     COBBLE — Heritage Craft
+  ──────────────────────────────────────────── */
+  #cobble {
+    background-color: #2C1A0E;
+    background-image:
+      repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(196,149,106,0.06) 28px, rgba(196,149,106,0.06) 29px),
+      repeating-linear-gradient(90deg, transparent, transparent 28px, rgba(196,149,106,0.04) 28px, rgba(196,149,106,0.04) 29px);
+  }
+
+  /* Leather texture overlay */
+  #cobble::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(123,45,62,0.35) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 30%, rgba(196,149,106,0.2) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .cobble-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 860px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .cobble-stamp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 72px; height: 72px;
+    border: 3px solid #C4956A;
+    border-radius: 50%;
+    margin-bottom: 28px;
+    opacity: 0.85;
+  }
+  .cobble-stamp svg { width: 38px; height: 38px; }
+
+  .cobble-brand {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(64px, 11vw, 130px);
+    font-weight: 900;
+    color: #F5EDD6;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    text-shadow: 0 4px 24px rgba(0,0,0,0.5);
+  }
+
+  .cobble-rule {
+    width: 120px; height: 2px;
+    background: linear-gradient(90deg, transparent, #C4956A, transparent);
+    margin: 20px auto;
+  }
+
+  .cobble-tagline {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(16px, 2.5vw, 22px);
+    font-style: italic;
+    color: #C4956A;
+    letter-spacing: 0.06em;
+    margin-bottom: 48px;
+  }
+
+  /* Cobble sachet mockup */
+  .cobble-sachet {
+    width: 200px;
+    margin: 0 auto 48px;
+    position: relative;
+  }
+  .cobble-sachet svg { width: 100%; height: auto; display: block; }
+
+  /* Sub-taglines */
+  .cobble-tags {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 48px;
+  }
+  .cobble-tag {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,237,214,0.55);
+    border-top: 1px solid rgba(196,149,106,0.35);
+    padding-top: 10px;
+  }
+
+  /* Palette swatches */
+  .palette {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 36px;
+    flex-wrap: wrap;
+  }
+  .swatch {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+  .swatch-dot {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    border: 2px solid rgba(255,255,255,0.12);
+  }
+  .swatch-label {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+    opacity: 0.55;
+  }
+
+  /* SKU cards — Cobble */
+  .cobble-skus {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .cobble-sku {
+    background: rgba(245,237,214,0.06);
+    border: 1px solid rgba(196,149,106,0.35);
+    border-radius: 4px;
+    padding: 20px 28px;
+    text-align: center;
+    min-width: 140px;
+    position: relative;
+  }
+  .cobble-sku::before {
+    content: '';
+    position: absolute;
+    inset: 3px;
+    border: 1px dashed rgba(196,149,106,0.2);
+    border-radius: 2px;
+    pointer-events: none;
+  }
+  .cobble-sku-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #F5EDD6;
+    margin-bottom: 4px;
+  }
+  .cobble-sku-sub {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: #C4956A;
+    opacity: 0.75;
+  }
+
+  /* ────────────────────────────────────────────
+     BUFF — Performance / Bold
+  ──────────────────────────────────────────── */
+  #buff {
+    background-color: #0D0D0D;
+    background-image:
+      repeating-linear-gradient(-45deg, transparent, transparent 30px, rgba(245,197,24,0.03) 30px, rgba(245,197,24,0.03) 31px);
+  }
+  #buff::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 8px;
+    background: #F5C518;
+  }
+  #buff::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 8px;
+    background: #F5C518;
+  }
+
+  .buff-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .buff-bolt {
+    display: inline-block;
+    margin-bottom: 16px;
+  }
+
+  .buff-brand {
+    font-family: 'Bebas Neue', 'Impact', sans-serif;
+    font-size: clamp(100px, 20vw, 220px);
+    font-weight: 400;
+    color: #FFFFFF;
+    line-height: 0.85;
+    letter-spacing: -0.01em;
+    text-shadow: 6px 6px 0 #F5C518;
+    margin-bottom: 8px;
+  }
+
+  .buff-stripe {
+    width: 100%;
+    max-width: 500px;
+    height: 6px;
+    background: #F5C518;
+    margin: 16px auto;
+    position: relative;
+  }
+  .buff-stripe::before {
+    content: '';
+    position: absolute;
+    right: -20px; top: -8px;
+    width: 0; height: 0;
+    border-left: 20px solid #F5C518;
+    border-top: 11px solid transparent;
+    border-bottom: 11px solid transparent;
+  }
+
+  .buff-tagline {
+    font-family: 'Bebas Neue', 'Impact', sans-serif;
+    font-size: clamp(20px, 4vw, 38px);
+    color: #C0C0C0;
+    letter-spacing: 0.12em;
+    margin-bottom: 40px;
+  }
+
+  /* Buff sachet */
+  .buff-sachet {
+    width: 200px;
+    margin: 0 auto 40px;
+  }
+
+  /* Buff sub-taglines */
+  .buff-tags {
+    display: flex;
+    gap: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 44px;
+  }
+  .buff-tag {
+    font-family: 'Bebas Neue', 'Impact', sans-serif;
+    font-size: clamp(13px, 2vw, 18px);
+    letter-spacing: 0.15em;
+    color: #F5C518;
+    padding: 8px 20px;
+    border-right: 2px solid rgba(245,197,24,0.3);
+  }
+  .buff-tag:last-child { border-right: none; }
+
+  .buff-palette .swatch-label { color: #C0C0C0; }
+
+  /* SKU cards — Buff */
+  .buff-skus {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .buff-sku {
+    background: #1A1A1A;
+    border: 2px solid #F5C518;
+    padding: 20px 28px;
+    text-align: center;
+    min-width: 140px;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+  }
+  .buff-sku-name {
+    font-family: 'Bebas Neue', 'Impact', sans-serif;
+    font-size: 18px;
+    color: #FFFFFF;
+    letter-spacing: 0.1em;
+    margin-bottom: 4px;
+  }
+  .buff-sku-sub {
+    font-family: 'Bebas Neue', 'Impact', sans-serif;
+    font-size: 12px;
+    color: #F5C518;
+    letter-spacing: 0.2em;
+  }
+
+  /* ────────────────────────────────────────────
+     LACE — Minimal / Fashion
+  ──────────────────────────────────────────── */
+  #lace {
+    background-color: #F4F1EC;
+    background-image: none;
+  }
+
+  .lace-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 820px;
+    width: 100%;
+    text-align: left;
+    padding: 0 16px;
+  }
+
+  .lace-logo-mark {
+    margin-bottom: 40px;
+  }
+
+  .lace-brand {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: clamp(72px, 14vw, 160px);
+    font-weight: 300;
+    color: #1B4FD8;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    margin-bottom: 24px;
+  }
+
+  .lace-rule {
+    width: 60px; height: 1px;
+    background: #111111;
+    margin-bottom: 20px;
+  }
+
+  .lace-tagline {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: clamp(14px, 2vw, 18px);
+    font-weight: 400;
+    color: #111111;
+    letter-spacing: 0.02em;
+    margin-bottom: 56px;
+    opacity: 0.7;
+  }
+
+  .lace-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: start;
+    margin-bottom: 48px;
+  }
+
+  /* Lace sachet */
+  .lace-sachet-wrap {
+    display: flex;
+    justify-content: flex-start;
+  }
+  .lace-sachet { width: 180px; }
+
+  /* Sub-taglines */
+  .lace-tags {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 8px;
+  }
+  .lace-tag {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    color: #111111;
+    letter-spacing: 0.04em;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(17,17,17,0.12);
+    opacity: 0.65;
+  }
+  .lace-tag:last-child { border-bottom: none; }
+
+  .lace-palette { justify-content: flex-start; margin-bottom: 36px; }
+  .lace-palette .swatch-label { color: #111111; }
+  .lace-palette .swatch-dot { border-color: rgba(17,17,17,0.15); }
+
+  /* SKU cards — Lace */
+  .lace-skus {
+    display: flex;
+    gap: 1px;
+    background: rgba(17,17,17,0.12);
+    border: 1px solid rgba(17,17,17,0.12);
+  }
+  .lace-sku {
+    background: #F4F1EC;
+    padding: 20px 28px;
+    text-align: left;
+    flex: 1;
+    min-width: 120px;
+    border-right: 1px solid rgba(17,17,17,0.12);
+  }
+  .lace-sku:last-child { border-right: none; }
+  .lace-sku-name {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1B4FD8;
+    margin-bottom: 4px;
+    letter-spacing: -0.01em;
+  }
+  .lace-sku-sub {
+    font-family: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    font-size: 11px;
+    color: #111111;
+    opacity: 0.45;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .lace-grid { grid-template-columns: 1fr; gap: 32px; }
+    .lace-inner { text-align: center; }
+    .lace-palette { justify-content: center; }
+    .lace-rule { margin: 0 auto 20px; }
+    .lace-sachet-wrap { justify-content: center; }
+    .lace-skus { flex-direction: column; }
+    .buff-tags { flex-direction: column; align-items: center; }
+    .buff-tag { border-right: none; border-bottom: 1px solid rgba(245,197,24,0.3); }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <a href="#cobble">COBBLE</a>
+  <span class="sep">·</span>
+  <a href="#buff">BUFF</a>
+  <span class="sep">·</span>
+  <a href="#lace">LACE</a>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     SECTION A — COBBLE
+══════════════════════════════════════════ -->
+<section id="cobble">
+  <div class="cobble-inner">
+
+    <!-- Wax seal stamp icon -->
+    <div class="cobble-stamp">
+      <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Boot sole icon -->
+        <ellipse cx="20" cy="28" rx="13" ry="7" stroke="#C4956A" stroke-width="1.5"/>
+        <path d="M10 22 Q10 12 20 10 Q30 8 30 18 L30 22" stroke="#C4956A" stroke-width="1.5" fill="none"/>
+        <line x1="10" y1="22" x2="30" y2="22" stroke="#C4956A" stroke-width="1.5"/>
+        <line x1="13" y1="25" x2="27" y2="25" stroke="#C4956A" stroke-width="1" stroke-dasharray="2 2"/>
+      </svg>
+    </div>
+
+    <div class="cobble-brand">COBBLE</div>
+
+    <div class="cobble-rule"></div>
+
+    <div class="cobble-tagline">Crafted for the road. Built for your leather.</div>
+
+    <!-- Sachet Mockup -->
+    <div class="cobble-sachet">
+      <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="cSachetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#7B2D3E"/>
+            <stop offset="100%" style="stop-color:#5a1f2c"/>
+          </linearGradient>
+          <pattern id="cStitch" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse">
+            <rect width="12" height="12" fill="none"/>
+            <line x1="0" y1="6" x2="5" y2="6" stroke="#C4956A" stroke-width="0.8" stroke-dasharray="3,2" opacity="0.5"/>
+          </pattern>
+        </defs>
+        <!-- Sachet body -->
+        <rect x="10" y="10" width="180" height="260" rx="8" fill="url(#cSachetGrad)"/>
+        <!-- Kraft paper texture overlay -->
+        <rect x="10" y="10" width="180" height="260" rx="8" fill="url(#cStitch)" opacity="0.3"/>
+        <!-- Stitched border -->
+        <rect x="18" y="18" width="164" height="244" rx="5" fill="none" stroke="#C4956A" stroke-width="1" stroke-dasharray="4 3" opacity="0.6"/>
+        <!-- Top tan band -->
+        <rect x="10" y="10" width="180" height="50" rx="8" fill="#C4956A" opacity="0.9"/>
+        <rect x="10" y="48" width="180" height="12" fill="#C4956A" opacity="0.9"/>
+        <!-- Brand name -->
+        <text x="100" y="44" font-family="Georgia, serif" font-size="18" font-weight="900" fill="#2C1A0E" text-anchor="middle" letter-spacing="4">COBBLE</text>
+        <!-- Wax seal circle -->
+        <circle cx="100" cy="130" r="36" fill="#2C1A0E" opacity="0.6"/>
+        <circle cx="100" cy="130" r="30" fill="none" stroke="#C4956A" stroke-width="1.5"/>
+        <!-- Boot icon in seal -->
+        <text x="100" y="137" font-family="Georgia, serif" font-size="28" fill="#C4956A" text-anchor="middle">👞</text>
+        <!-- Sub text -->
+        <text x="100" y="196" font-family="Georgia, serif" font-size="9" font-style="italic" fill="#F5EDD6" text-anchor="middle" opacity="0.8">LEATHER CLEANING WIPE</text>
+        <line x1="40" y1="205" x2="160" y2="205" stroke="#C4956A" stroke-width="0.5" opacity="0.5"/>
+        <text x="100" y="222" font-family="Georgia, serif" font-size="8" fill="#C4956A" text-anchor="middle" opacity="0.7">SINGLE</text>
+        <!-- Bottom notch -->
+        <path d="M85 258 L100 270 L115 258" fill="#C4956A" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <!-- Sub-taglines -->
+    <div class="cobble-tags">
+      <span class="cobble-tag">Crafted for the road</span>
+      <span class="cobble-tag">For leather worth protecting</span>
+      <span class="cobble-tag">Your cobbler. Your pocket.</span>
+    </div>
+
+    <!-- Palette -->
+    <div class="palette" style="margin-bottom:40px;">
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#7B2D3E;"></div>
+        <span class="swatch-label" style="color:#C4956A;">Burgundy</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#C4956A;"></div>
+        <span class="swatch-label" style="color:#C4956A;">Tan</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#F5EDD6; border-color:rgba(196,149,106,0.4);"></div>
+        <span class="swatch-label" style="color:#C4956A;">Cream</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#2C1A0E;"></div>
+        <span class="swatch-label" style="color:#C4956A;">Dark Brown</span>
+      </div>
+    </div>
+
+    <!-- SKUs -->
+    <div class="cobble-skus">
+      <div class="cobble-sku">
+        <div class="cobble-sku-name">COBBLE Single</div>
+        <div class="cobble-sku-sub">One wipe</div>
+      </div>
+      <div class="cobble-sku">
+        <div class="cobble-sku-name">COBBLE Ten</div>
+        <div class="cobble-sku-sub">10-pack tin</div>
+      </div>
+      <div class="cobble-sku">
+        <div class="cobble-sku-name">COBBLE Traveler</div>
+        <div class="cobble-sku-sub">Pocket kit</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION B — BUFF
+══════════════════════════════════════════ -->
+<section id="buff">
+  <div class="buff-inner">
+
+    <!-- Lightning bolt -->
+    <div class="buff-bolt">
+      <svg width="48" height="64" viewBox="0 0 48 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="28,0 8,36 22,36 20,64 40,28 26,28" fill="#F5C518"/>
+      </svg>
+    </div>
+
+    <div class="buff-brand">BUFF</div>
+
+    <div class="buff-stripe"></div>
+
+    <div class="buff-tagline">SHINE FAST. MOVE FASTER.</div>
+
+    <!-- Sachet Mockup -->
+    <div class="buff-sachet">
+      <svg viewBox="0 0 200 280" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="bSachetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#1a1a1a"/>
+            <stop offset="100%" style="stop-color:#0a0a0a"/>
+          </linearGradient>
+        </defs>
+        <!-- Sachet body -->
+        <rect x="10" y="10" width="180" height="260" rx="4" fill="url(#bSachetGrad)"/>
+        <!-- Yellow lightning stripe -->
+        <polygon points="10,80 190,60 190,90 10,110" fill="#F5C518"/>
+        <!-- Speed lines -->
+        <line x1="20" y1="150" x2="180" y2="148" stroke="rgba(255,255,255,0.05)" stroke-width="3"/>
+        <line x1="20" y1="162" x2="160" y2="160" stroke="rgba(255,255,255,0.04)" stroke-width="2"/>
+        <line x1="20" y1="172" x2="140" y2="170" stroke="rgba(255,255,255,0.03)" stroke-width="2"/>
+        <!-- BUFF brand name massive -->
+        <text x="100" y="58" font-family="Impact, sans-serif" font-size="42" fill="#FFFFFF" text-anchor="middle" letter-spacing="-1">BUFF</text>
+        <!-- Yellow stripe label -->
+        <!-- Sub text -->
+        <text x="100" y="200" font-family="Impact, sans-serif" font-size="11" fill="#C0C0C0" text-anchor="middle" letter-spacing="3">LEATHER WIPE</text>
+        <text x="100" y="220" font-family="Impact, sans-serif" font-size="9" fill="#F5C518" text-anchor="middle" letter-spacing="4">SINGLE</text>
+        <!-- Chrome border accent -->
+        <rect x="10" y="10" width="180" height="260" rx="4" fill="none" stroke="#C0C0C0" stroke-width="0.5" opacity="0.3"/>
+        <!-- Corner cuts -->
+        <polygon points="10,10 30,10 10,30" fill="#F5C518" opacity="0.7"/>
+        <polygon points="190,270 170,270 190,250" fill="#F5C518" opacity="0.7"/>
+        <!-- Tear notch -->
+        <path d="M85 268 L100 278 L115 268" fill="#F5C518"/>
+      </svg>
+    </div>
+
+    <!-- Sub-taglines -->
+    <div class="buff-tags">
+      <span class="buff-tag">SHINE FAST.</span>
+      <span class="buff-tag">ZERO EFFORT. MAXIMUM SHINE.</span>
+      <span class="buff-tag">YOUR SHOES. HANDLED.</span>
+    </div>
+
+    <!-- Palette -->
+    <div class="palette buff-palette" style="margin-bottom:40px;">
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#0D0D0D; border-color:rgba(255,255,255,0.2);"></div>
+        <span class="swatch-label" style="color:#C0C0C0;">Matte Black</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#C0C0C0;"></div>
+        <span class="swatch-label" style="color:#C0C0C0;">Chrome</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#F5C518;"></div>
+        <span class="swatch-label" style="color:#C0C0C0;">Electric</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#FFFFFF;"></div>
+        <span class="swatch-label" style="color:#C0C0C0;">White</span>
+      </div>
+    </div>
+
+    <!-- SKUs -->
+    <div class="buff-skus">
+      <div class="buff-sku">
+        <div class="buff-sku-name">BUFF SINGLE</div>
+        <div class="buff-sku-sub">One wipe</div>
+      </div>
+      <div class="buff-sku">
+        <div class="buff-sku-name">BUFF 10-PACK</div>
+        <div class="buff-sku-sub">Full reload</div>
+      </div>
+      <div class="buff-sku">
+        <div class="buff-sku-name">BUFF KIT</div>
+        <div class="buff-sku-sub">EDC ready</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SECTION C — LACE
+══════════════════════════════════════════ -->
+<section id="lace">
+  <div class="lace-inner">
+
+    <!-- Abstract shoelace loop logo mark -->
+    <div class="lace-logo-mark">
+      <svg width="56" height="40" viewBox="0 0 56 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 32 C8 32 4 20 14 14 C24 8 32 16 28 24 C24 32 14 36 20 38" stroke="#1B4FD8" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M48 8 C48 8 52 20 42 26 C32 32 24 24 28 16 C32 8 42 4 36 2" stroke="#1B4FD8" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <circle cx="20" cy="38" r="2.5" fill="#1B4FD8"/>
+        <circle cx="36" cy="2" r="2.5" fill="#1B4FD8"/>
+      </svg>
+    </div>
+
+    <div class="lace-brand">lace</div>
+
+    <div class="lace-rule"></div>
+
+    <div class="lace-tagline">For the ones who notice.</div>
+
+    <!-- Grid layout: sachet + taglines -->
+    <div class="lace-grid">
+
+      <!-- Sachet mockup -->
+      <div class="lace-sachet-wrap">
+        <div class="lace-sachet">
+          <svg viewBox="0 0 180 260" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="lSachetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#F4F1EC"/>
+                <stop offset="100%" style="stop-color:#ece8e0"/>
+              </linearGradient>
+            </defs>
+            <!-- Sachet body -->
+            <rect x="8" y="8" width="164" height="244" rx="3" fill="url(#lSachetGrad)"/>
+            <!-- Thin border -->
+            <rect x="8" y="8" width="164" height="244" rx="3" fill="none" stroke="#D4C5A9" stroke-width="1"/>
+            <!-- Single cobalt rule -->
+            <line x1="8" y1="70" x2="172" y2="70" stroke="#1B4FD8" stroke-width="2"/>
+            <!-- Brand name -->
+            <text x="90" y="54" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="300" fill="#1B4FD8" text-anchor="middle" letter-spacing="-1">lace</text>
+            <!-- Lace loop mark -->
+            <g transform="translate(68, 100) scale(0.85)">
+              <path d="M8 32 C8 32 4 20 14 14 C24 8 32 16 28 24 C24 32 14 36 20 38" stroke="#1B4FD8" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <path d="M48 8 C48 8 52 20 42 26 C32 32 24 24 28 16 C32 8 42 4 36 2" stroke="#1B4FD8" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <circle cx="20" cy="38" r="2.5" fill="#1B4FD8"/>
+              <circle cx="36" cy="2" r="2.5" fill="#1B4FD8"/>
+            </g>
+            <!-- Sub text -->
+            <text x="90" y="185" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#111111" text-anchor="middle" letter-spacing="3" opacity="0.4">LEATHER CLEANING WIPE</text>
+            <line x1="30" y1="195" x2="150" y2="195" stroke="#D4C5A9" stroke-width="0.5"/>
+            <text x="90" y="212" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8" fill="#1B4FD8" text-anchor="middle" letter-spacing="4" opacity="0.8">SINGLE</text>
+            <!-- Minimal tear notch -->
+            <path d="M78 252 L90 260 L102 252" fill="#D4C5A9" opacity="0.6"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Sub-taglines stacked -->
+      <div class="lace-tags">
+        <div class="lace-tag">For the ones who notice.</div>
+        <div class="lace-tag">Clean is a choice.</div>
+        <div class="lace-tag">Detail obsessed.</div>
+      </div>
+
+    </div>
+
+    <!-- Palette -->
+    <div class="palette lace-palette">
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#111111;"></div>
+        <span class="swatch-label" style="color:#111111; opacity:0.5;">Off-Black</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#F4F1EC; border-color:rgba(17,17,17,0.2);"></div>
+        <span class="swatch-label" style="color:#111111; opacity:0.5;">Off-White</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#1B4FD8;"></div>
+        <span class="swatch-label" style="color:#111111; opacity:0.5;">Cobalt</span>
+      </div>
+      <div class="swatch">
+        <div class="swatch-dot" style="background:#D4C5A9;"></div>
+        <span class="swatch-label" style="color:#111111; opacity:0.5;">Sand</span>
+      </div>
+    </div>
+
+    <!-- SKUs -->
+    <div class="lace-skus">
+      <div class="lace-sku">
+        <div class="lace-sku-name">lace single</div>
+        <div class="lace-sku-sub">one wipe</div>
+      </div>
+      <div class="lace-sku">
+        <div class="lace-sku-name">lace ten</div>
+        <div class="lace-sku-sub">10-pack</div>
+      </div>
+      <div class="lace-sku">
+        <div class="lace-sku-name">lace travel</div>
+        <div class="lace-sku-sub">pocket kit</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
